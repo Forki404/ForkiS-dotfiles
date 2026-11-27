@@ -1,0 +1,66 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 36,
+    "margin-top": 8,
+    "margin-left": 12,
+    "margin-right": 12,
+
+    "modules-left": [
+        "hyprland/workspaces",
+	"hyprland/window"
+    ],
+
+    "modules-center": [],
+
+    "modules-right": [
+        "memory",
+        "pulseaudio",
+	"hyprland/language",
+        "clock",
+	"custom/dnd",
+        "tray",
+	"custom/power"
+    ],
+
+    "hyprland/window": {
+	"format": "{}",
+	"max-length": 35,
+	"separate-outputs": true
+},
+
+    "hyprland/language": {
+	"format": "{short}",
+	"format-en": "EN",
+	"format-ru": "RU",
+	"tooltip": true
+},
+
+    "pulseaudio": {
+        "format": "{icon} {volume}%",
+        "format-muted": "󰝟 Muted",
+        "format-icons": {
+            "default": ["󰕿", "󰖀", "󰕾"],
+            "headphone": "󰋋",
+            "speaker": "󰓃"
+        },
+        "scroll-step": 5,
+        "on-click": "pavucontrol",
+        "on-click-right": "pavucontrol"
+    },
+    
+    "custom/power": {
+	"format": "󰐥",
+	"tooltip": false,
+	"on-click": "~/.config/waybar/scripts/power-menu.sh"
+},
+
+    "custom/dnd": {
+    	"exec": "~/.config/waybar/scripts/dnd-status.sh",
+    	"return-type": "json",
+    	"interval": 1,
+    	"on-click": "~/.config/waybar/scripts/dnd.sh"
+}
+
+},
+
