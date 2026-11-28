@@ -9,7 +9,7 @@ window#waybar {
 }
 
 #workspaces,
-#window,
+#custom-window-title,
 #cpu,
 #language,
 #memory,
@@ -36,7 +36,7 @@ window#waybar {
     color: #25232a;
 }
 
-#window {
+#custom-window-title {
 	color: #eeeeff;
 }
 

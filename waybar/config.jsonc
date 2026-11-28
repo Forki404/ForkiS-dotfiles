@@ -8,7 +8,7 @@
 
     "modules-left": [
         "hyprland/workspaces",
-	"hyprland/window"
+	"custom/window-title"
     ],
 
     "modules-center": [],
@@ -23,10 +23,10 @@
 	"custom/power"
     ],
 
-    "hyprland/window": {
-	"format": "{}",
-	"max-length": 35,
-	"separate-outputs": true
+    "custom/window-title": {
+	"exec": "~/.config/waybar/scripts/window-title.sh",
+	"interval": 1,
+	"format": "{}"
 },
 
     "hyprland/language": {
