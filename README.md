@@ -10,7 +10,7 @@ My personal Linux configuration files (dotfiles).
    ```
    or
    ```bash
-   https://github.com/Forki404/GraphiteDots
+   git clone https://github.com/Forki404/GraphiteDots
    ```
 3. Copy all files and folders from the cloned repository into `~/.config/`.
 4. Restart the corresponding applications or log out and log back in.
@@ -27,7 +27,7 @@ My personal Linux configuration files (dotfiles).
    ```
    или
    ```bash
-   https://github.com/Forki404/GraphiteDots
+   git clone https://github.com/Forki404/GraphiteDots
    ```
 3. Скопируйте все файлы и папки из клонированного репозитория в `~/.config/`.
 4. Перезапустите соответствующие приложения или выйдите из системы и войдите снова.
