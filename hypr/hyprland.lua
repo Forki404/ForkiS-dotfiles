@@ -304,6 +304,8 @@ end)
 
 -- hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"))
 
+hl.bind("SUPER + M", hl.dsp.exec_cmd("bash ~/.config/waybar/scripts/power-menu.sh"))
+
 hl.bind("SUPER +L", function()
 	hl.exec_cmd("hyprlock")
 end)
