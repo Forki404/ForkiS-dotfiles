@@ -8,8 +8,12 @@ My personal Linux configuration files (dotfiles).
    ```bash
    git clone https://github.com/Forki404/ForkiS-dotfiles.git
    ```
-2. Copy all files and folders from the cloned repository into `~/.config/`.
-3. Restart the corresponding applications or log out and log back in.
+   or
+   ```bash
+   https://github.com/Forki404/GraphiteDots
+   ```
+3. Copy all files and folders from the cloned repository into `~/.config/`.
+4. Restart the corresponding applications or log out and log back in.
 
 ## Дотфайлы Форки
 
@@ -21,5 +25,9 @@ My personal Linux configuration files (dotfiles).
    ```bash
    git clone https://github.com/Forki404/ForkiS-dotfiles.git
    ```
-2. Скопируйте все файлы и папки из клонированного репозитория в `~/.config/`.
-3. Перезапустите соответствующие приложения или выйдите из системы и войдите снова.
+   или
+   ```bash
+   https://github.com/Forki404/GraphiteDots
+   ```
+3. Скопируйте все файлы и папки из клонированного репозитория в `~/.config/`.
+4. Перезапустите соответствующие приложения или выйдите из системы и войдите снова.
