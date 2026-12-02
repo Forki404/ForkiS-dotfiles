@@ -1,6 +1,54 @@
-# Graphite Dotfiles
+# Graphite Dots
 
-My personal Linux configuration files (dotfiles).
+Minimalist and simple dotfiles for Linux. A lightweight Hyprland setup built around a small set of tools: Hyprland, Hyprlock, Kitty, Fish, Waybar, Rofi and Wofi. No bloat, just a clean and fast desktop that is easy to read, tweak and make your own.
+
+## Keybindings
+
+`SUPER` is the Windows key.
+
+### Hyprland
+
+| Shortcut | Action |
+| --- | --- |
+| `SUPER + Q` | Open terminal (Kitty) |
+| `SUPER + C` | Close active window |
+| `SUPER + H` | Toggle screen-share protection for the active window |
+| `SUPER + M` | Open power menu |
+| `SUPER + L` | Lock screen (Hyprlock) |
+| `SUPER + E` | Open file manager (Dolphin) |
+| `SUPER + R` | Open app launcher (hyprlauncher) |
+| `SUPER + A` | Open app launcher (Wofi) |
+| `SUPER + Z` | Toggle floating window |
+| `SUPER + P` | Toggle pseudo-tiling |
+| `SUPER + J` | Toggle split (dwindle layout) |
+| `SUPER + V` | Clipboard history (cliphist + Wofi) |
+| `PRINT` | Screenshot an area to clipboard (grim + slurp) |
+| `SUPER + ←/→/↑/↓` | Move focus between windows |
+| `SUPER + 1…0` | Switch to workspace 1–10 |
+| `SUPER + SHIFT + 1…0` | Move active window to workspace 1–10 |
+| `SUPER + S` | Toggle special workspace `magic` |
+| `SUPER + SHIFT + S` | Move active window to special workspace `magic` |
+| `SUPER + scroll down/up` | Switch to next/previous workspace |
+| `SUPER + left mouse drag` | Move window |
+| `SUPER + right mouse drag` | Resize window |
+| `ALT + SHIFT` | Switch keyboard layout (US/RU) |
+| `3-finger horizontal swipe` | Switch workspace |
+| `XF86AudioRaiseVolume` / `XF86AudioLowerVolume` | Volume up / down (5%) |
+| `XF86AudioMute` | Mute output |
+| `XF86AudioMicMute` | Mute microphone |
+| `XF86MonBrightnessUp` / `XF86MonBrightnessDown` | Brightness up / down (5%) |
+| `XF86AudioNext` / `XF86AudioPrev` | Next / previous track |
+| `XF86AudioPlay` / `XF86AudioPause` | Play/pause |
+
+### Waybar
+
+| Shortcut | Action |
+| --- | --- |
+| Left click on volume | Open `pavucontrol` |
+| Right click on volume | Open `pavucontrol` |
+| Scroll on volume | Change volume by 5% |
+| Left click on power icon | Open power menu |
+| Left click on DND icon | Toggle Do Not Disturb |
 
 ## Installation
 
@@ -55,9 +103,57 @@ Supported package managers:
 2. Copy all files and folders from the cloned repository into `~/.config/`.
 3. Restart the corresponding applications or log out and log back in.
 
-## Graphite Dotfiles (русский)
+## Graphite Dots (русский)
 
-Мои личные конфигурационные файлы для Linux.
+Минималистичные и простые дотфайлы для Linux. Лёгкая конфигурация Hyprland, построенная вокруг небольшого набора инструментов: Hyprland, Hyprlock, Kitty, Fish, Waybar, Rofi и Wofi. Ничего лишнего — только чистый и быстрый рабочий стол, который легко читать, менять и подстраивать под себя.
+
+## Сочетания клавиш
+
+`SUPER` — клавиша Windows.
+
+### Hyprland
+
+| Сочетание | Действие |
+| --- | --- |
+| `SUPER + Q` | Открыть терминал (Kitty) |
+| `SUPER + C` | Закрыть активное окно |
+| `SUPER + H` | Включить/выключить защиту окна от показа экрана |
+| `SUPER + M` | Открыть меню питания |
+| `SUPER + L` | Заблокировать экран (Hyprlock) |
+| `SUPER + E` | Открыть файловый менеджер (Dolphin) |
+| `SUPER + R` | Открыть лаунчер приложений (hyprlauncher) |
+| `SUPER + A` | Открыть лаунчер приложений (Wofi) |
+| `SUPER + Z` | Переключить плавающее окно |
+| `SUPER + P` | Переключить псевдотайлинг |
+| `SUPER + J` | Переключить разделение (dwindle) |
+| `SUPER + V` | История буфера обмена (cliphist + Wofi) |
+| `PRINT` | Скриншот области в буфер обмена (grim + slurp) |
+| `SUPER + ←/→/↑/↓` | Переместить фокус между окнами |
+| `SUPER + 1…0` | Переключиться на рабочий стол 1–10 |
+| `SUPER + SHIFT + 1…0` | Переместить активное окно на рабочий стол 1–10 |
+| `SUPER + S` | Переключить специальный рабочий стол `magic` |
+| `SUPER + SHIFT + S` | Переместить активное окно на специальный рабочий стол `magic` |
+| `SUPER + прокрутка вниз/вверх` | Следующий/предыдущий рабочий стол |
+| `SUPER + ЛКМ с перетаскиванием` | Переместить окно |
+| `SUPER + ПКМ с перетаскиванием` | Изменить размер окна |
+| `ALT + SHIFT` | Переключить раскладку клавиатуры (US/RU) |
+| `Свайп тремя пальцами по горизонтали` | Переключить рабочий стол |
+| `XF86AudioRaiseVolume` / `XF86AudioLowerVolume` | Громкость больше / меньше (5%) |
+| `XF86AudioMute` | Выключить/включить звук |
+| `XF86AudioMicMute` | Выключить/включить микрофон |
+| `XF86MonBrightnessUp` / `XF86MonBrightnessDown` | Яркость больше / меньше (5%) |
+| `XF86AudioNext` / `XF86AudioPrev` | Следующий / предыдущий трек |
+| `XF86AudioPlay` / `XF86AudioPause` | Воспроизведение/пауза |
+
+### Waybar
+
+| Сочетание | Действие |
+| --- | --- |
+| ЛКМ по громкости | Открыть `pavucontrol` |
+| ПКМ по громкости | Открыть `pavucontrol` |
+| Прокрутка по громкости | Изменить громкость на 5% |
+| ЛКМ по значку питания | Открыть меню питания |
+| ЛКМ по значку DND | Включить/выключить режим «Не беспокоить» |
 
 ## Установка
 
