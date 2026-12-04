@@ -36,8 +36,8 @@ PKG_MANAGER=""
 PKG_MANAGER_LABEL=""
 BACKUP_DIR=""
 
-APP_IDS=(hyprland hyprlock kitty fish waybar rofi wofi)
-APP_LABELS=(Hyprland Hyprlock Kitty Fish Waybar Rofi Wofi)
+APP_IDS=(hyprland hyprlock kitty fish waybar rofi wofi mako)
+APP_LABELS=(Hyprland Hyprlock Kitty Fish Waybar Rofi Wofi Mako)
 
 # -----------------------------------------------------------------------------
 # Large title
@@ -135,7 +135,7 @@ app_is_installed() {
         hyprland)
             command -v Hyprland >/dev/null 2>&1 || command -v hyprland >/dev/null 2>&1
             ;;
-        hyprlock|kitty|fish|waybar|rofi|wofi)
+        hyprlock|kitty|fish|waybar|rofi|wofi|mako)
             command -v "$1" >/dev/null 2>&1
             ;;
         *)
@@ -254,9 +254,17 @@ run_privileged() {
 }
 
 package_name_for() {
-    # These package names are shared by the supported package managers.
+    # Most package names are shared by the supported package managers.
     # Hyprland/Hyprlock may not be available in every distro's enabled repos.
-    printf '%s' "$1"
+    case "$1:$PKG_MANAGER" in
+        mako:apt)
+            # Debian/Ubuntu ship the notification daemon as mako-notifier.
+            printf '%s' "mako-notifier"
+            ;;
+        *)
+            printf '%s' "$1"
+            ;;
+    esac
 }
 
 install_dependencies() {

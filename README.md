@@ -1,6 +1,6 @@
 # Graphite Dots
 
-Minimalist and simple dotfiles for Linux. A lightweight Hyprland setup built around a small set of tools: Hyprland, Hyprlock, Kitty, Fish, Waybar, Rofi and Wofi. No bloat, just a clean and fast desktop that is easy to read, tweak and make your own.
+Minimalist and simple dotfiles for Linux. A lightweight Hyprland setup built around a small set of tools: Hyprland, Hyprlock, Kitty, Fish, Waybar, Rofi, Wofi and Mako. No bloat, just a clean and fast desktop that is easy to read, tweak and make your own.
 
 ## Keybindings
 
@@ -74,7 +74,7 @@ The repository includes an interactive installer that checks dependencies, can i
 
 What the installer does:
 
-- Detects installed dependencies: Hyprland, Hyprlock, Kitty, Fish, Waybar, Rofi and Wofi.
+- Detects installed dependencies: Hyprland, Hyprlock, Kitty, Fish, Waybar, Rofi, Wofi and Mako.
 - Detects the system package manager and can install missing packages.
 - Offers a full installation or a manual selection of components.
 - Copies the selected configurations into `~/.config`.
@@ -105,7 +105,7 @@ Supported package managers:
 
 ## Graphite Dots (русский)
 
-Минималистичные и простые дотфайлы для Linux. Лёгкая конфигурация Hyprland, построенная вокруг небольшого набора инструментов: Hyprland, Hyprlock, Kitty, Fish, Waybar, Rofi и Wofi. Ничего лишнего — только чистый и быстрый рабочий стол, который легко читать, менять и подстраивать под себя.
+Минималистичные и простые дотфайлы для Linux. Лёгкая конфигурация Hyprland, построенная вокруг небольшого набора инструментов: Hyprland, Hyprlock, Kitty, Fish, Waybar, Rofi, Wofi и Mako. Ничего лишнего — только чистый и быстрый рабочий стол, который легко читать, менять и подстраивать под себя.
 
 ## Сочетания клавиш
 
@@ -179,7 +179,7 @@ Supported package managers:
 
 Что делает установщик:
 
-- Проверяет наличие зависимостей: Hyprland, Hyprlock, Kitty, Fish, Waybar, Rofi и Wofi.
+- Проверяет наличие зависимостей: Hyprland, Hyprlock, Kitty, Fish, Waybar, Rofi, Wofi и Mako.
 - Определяет пакетный менеджер системы и может установить недостающие пакеты.
 - Предлагает полную установку или ручной выбор компонентов.
 - Копирует выбранные конфигурации в `~/.config`.
