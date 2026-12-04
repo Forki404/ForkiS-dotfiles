@@ -1,0 +1,63 @@
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# GRAPHITE BLUE — MAKO THEME
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# General
+font=JetBrainsMono Nerd Font 11
+markup=1
+actions=1
+history=1
+max-history=20
+
+# Position
+anchor=top-right
+layer=top
+outer-margin=12
+margin=8
+
+# Dimensions
+width=380
+height=120
+padding=14
+
+# Appearance
+background-color=#191926E6
+text-color=#C5D0E0FF
+
+border-size=2
+border-color=#377DDCFF
+border-radius=12
+
+# Icons
+icons=1
+max-icon-size=48
+icon-border-radius=8
+
+# Progress bar
+progress-color=over #33CCFFFF
+
+# Notification behavior
+default-timeout=6000
+ignore-timeout=0
+max-visible=4
+
+# Text
+text-alignment=left
+format=<b>%s</b>\n%b
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# URGENCY STYLES
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[urgency=low]
+border-color=#64748BFF
+text-color=#AAB6C8FF
+
+[urgency=normal]
+border-color=#377DDCFF
+
+[urgency=critical]
+background-color=#2B1822F5
+border-color=#F38BA8FF
+text-color=#F5DCE3FF
