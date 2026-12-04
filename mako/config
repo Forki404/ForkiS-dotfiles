@@ -61,3 +61,10 @@ border-color=#377DDCFF
 background-color=#2B1822F5
 border-color=#F38BA8FF
 text-color=#F5DCE3FF
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# DO NOT DISTURB
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[mode=do-not-disturb]
+invisible=1
